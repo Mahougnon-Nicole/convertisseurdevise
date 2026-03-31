@@ -1,0 +1,146 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(224, 235, 245, 1.0);
+    justify-items: center;
+}
+hr{
+    width: 95%;
+    border: solid 1px rgba(200, 200, 200, 0.5);
+    margin-bottom: 5%;
+}
+header{
+    background-color: rgba(26, 81, 143, 1.0);
+    height: 10vh;
+    width: 100%;
+    align-content: center;
+    justify-items: center;
+}
+header h2{
+    margin: 0;
+    columns: #fff;
+    font-size: 35px;
+    color: #fff;
+}
+.Convertisseur{
+    width: 70vw;
+    height: 80vh;
+    margin-top: 1%;
+    background-color: rgba(247, 248, 250, 1.0);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.78);
+    border-radius: 20px;
+}
+.Convertisseur_top{
+    width: 100%;
+    height: 20%;
+    background-color:rgba(215, 227, 239, 1.0);
+    text-align: center;
+    align-content: center;
+    border-radius: 20px 20px 0 0;
+}
+.Convertisseur_top h3{
+    font-size: 30px;
+    margin: 0;
+    color: rgba(30, 41, 59, 1.0);
+
+}
+.Convertisseur_top p{
+    margin: 10px;
+    color: rgba(30, 41, 59, 1.0);
+}
+.Convertisseur_center{
+    width: 100%;
+    height: 80%;
+}
+.Convertisseur_center form {
+    width: 100%;
+    height: 100%;
+    justify-items: center;
+}
+.Convertisseur_center .convertir{
+    box-sizing: border-box;
+    padding-top: 10px;
+    width: 95%;
+    height: 80%;
+    display: flex;
+    justify-content: space-around;
+
+}
+.formulaire_left{
+    border: solid 1px rgba(200, 200, 200, 0.5);
+    width: 45%;
+    height: 100%;
+    justify-items: center;
+}
+.formulaire_left .utilisateurs{
+    margin-top: 10%;
+    width: 90%;
+    height: 50%;
+    align-content: center;
+}
+.formulaire_left h4{
+    margin: 10px;
+    font-size: 25px;
+}
+.formulaire_left select {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: rgba(226, 232, 240, 1.0)
+}
+.formulaire_left input {
+    padding: 10px;
+    width: 94%;
+}
+.direction{
+    height: 100%;
+    align-content: center;
+}
+.direction h4{
+    font-size: 30px;
+    margin: 5px 0;
+}
+.direction p{
+    margin: 0;
+}
+.formulaire_right{ 
+    border: solid 1px rgba(200, 200, 200, 0.5);
+    width: 45%;
+    height: 100%;
+    justify-items: center;
+}
+.formulaire_right h4{
+    margin: 10px;
+    font-size: 25px;
+}
+.formulaire_right .input{
+    width: 90%;
+    height: 30%;
+    margin-bottom: 25px;
+}
+.formulaire_right select {
+    padding: 10px ;
+    margin-bottom: 10px;
+    width: 100%;
+    background-color: rgba(226, 232, 240, 1.0);
+}
+.formulaire_right input{
+    padding: 10px;
+    width: 93%;
+
+}
+.Convertisseur_bottom{
+    margin-top: 2%;
+    width: 50%;
+    height: 10%;
+}
+.Convertisseur_bottom input{
+    padding: 10px 30px;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+    color: #fff;
+    background-color: rgba(26, 81, 143, 1.0);
+    border: solid 1px rgba(26, 81, 143, 1.0);
+}
